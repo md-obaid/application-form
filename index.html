@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Application Form</title>
+<style>
+body {
+    background-color: #f0f0f0;
+    font-family: Arial;
+}
+h2 {
+    text-align: center;
+    color: #333;
+}
+form {
+    background-color: white;
+    width: 300px;
+    margin: 50px auto;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+input, select, textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 7px 15px;
+}
+</style>
+</head>
+<body>
+<h2>Application Form</h2>
+<form>
+<label>Full Name:</label>
+<input type="text" name="name" required>
+
+<label>Email:</label>
+<input type="email" name="email" required>
+
+<label>Phone Number:</label>
+<input type="tel" name="phone" required>
+
+<label>Gender:</label><br>
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female<br><br>
+
+<label>Course:</label>
+<select name="course">
+<option>B.Tech</option>
+<option>BCA</option>
+<option>BSc</option>
+<option>Other</option>
+</select>
+
+<label>Address:</label>
+<textarea rows="3" name="address"></textarea>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+</form>
+</body>
+</html>
